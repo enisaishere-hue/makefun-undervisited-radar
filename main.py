@@ -197,6 +197,7 @@ def process_file(in_path, out_path):
 
 
 def main(argv):
+    os.umask(0o022)
     input_dir = argv[1] if len(argv) > 1 else INPUT_DIR
     output_dir = argv[2] if len(argv) > 2 else OUTPUT_DIR
     os.makedirs(output_dir, exist_ok=True)
